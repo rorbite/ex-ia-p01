@@ -1,0 +1,10 @@
+---
+description: Usar Makefile e tooling para operações padrão; rodar testes após mudanças.
+globs: 
+alwaysApply: true
+---
+
+- Raiz do projeto: p01 (este diretório).
+- Para build, teste, Docker e lint use o Makefile: `make build`, `make test`, `make docker-up`, `make docker-down`, `make lint`. Para invocar o agente via CLI use `make agent-run` ou `make agent-task TASK="..."`.
+- Os scripts em `tooling/` (ex.: `tooling/agent-run.sh`, `tooling/agent-task.sh`) encapsulam a invocação do Cursor Agent CLI com workspace e auto-aprovação.
+- Após alterações em código, executar os testes (ex.: `make test`) e iterar até passarem.
