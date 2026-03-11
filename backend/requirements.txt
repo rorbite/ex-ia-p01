@@ -1,1 +1,11 @@
-# Dependências serão adicionadas na Fase 1
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+pydantic>=2,<3
+sqlalchemy>=2,<3
+alembic>=1.14,<2
+psycopg2-binary>=2.9,<3
+httpx>=0.28,<1
+feedparser>=6.0,<7
+openai>=1.0,<2
+pytest>=8,<9
+pytest-asyncio>=0.25,<1

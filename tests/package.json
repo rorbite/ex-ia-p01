@@ -1,0 +1,14 @@
+{
+  "name": "p01-e2e-tests",
+  "private": true,
+  "scripts": {
+    "cy:run": "cypress run",
+    "cy:open": "cypress open",
+    "test": "wait-on http-get://frontend:3000/api/health --timeout 120000 && cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13",
+    "typescript": "^5",
+    "wait-on": "^8"
+  }
+}
